@@ -1,0 +1,3 @@
+[submodule "lecture01/assignment1-basics"]
+	path = lecture01/assignment1-basics
+	url = git@github.com:eddieran/assignment1-basics.git
